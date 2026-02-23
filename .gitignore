@@ -1,0 +1,56 @@
+## --- Swift / Xcode 相關 ---
+# 編譯產出的二進位檔與快取
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# 個人化設定（如視窗位置、開啟過的檔案）
+xcuserdata/
+
+# 專案狀態快取
+*.uicache
+
+# Xcode 專案檔案結構（如果不需要分享斷點或個人 Schema）
+*.xccheckout
+*.xcscheme
+!default.xcscheme
+*.macpace
+*.xcuserstate
+
+## --- 依賴管理工具 (Dependency Managers) ---
+
+# Swift Package Manager (SPM)
+.build/
+.swiftpm/
+# 如果你不想把抓下來的套件原始碼推上去，可以取消註解下面這行
+# Packages/
+
+# CocoaPods
+# 建議保留 Pods/ 目錄以便團隊有一致的開發環境，
+# 但如果你偏好每次都重新 pod install，可以取消註解下一行
+# Pods/
+
+# Carthage
+Carthage/Build/
+
+## --- 其他系統與工具 ---
+
+# macOS 系統檔案
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# 敏感資訊 (建議將 API Key 放在 .env 中)
+.env
+*.pem
+*.key
